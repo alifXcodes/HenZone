@@ -1,0 +1,20 @@
+Image names:
+offer1.jpg
+offer2.jpg
+popup.jpg
+leg-boneless.jpg
+domestic-with-skin.jpg
+broiler-without-skin.jpg
+broiler-skin.jpg
+gila-koliza-clean.jpg
+chicken-keema.jpg
+drumstick-without-skin.jpg
+curry-cut.jpg
+full-leg-with-skin.jpg
+only-leg-clean.jpg
+chicken-head.jpg
+breast-boneless.jpg
+chicken-bones.jpg
+shonali-chicken.jpg
+whole-chicken-with-skin.jpg
+chicken-wings-premium.jpg
