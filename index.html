@@ -103,19 +103,21 @@ const P=[
  ["Leg Boneless",430,"https://fooppers.in/wp-content/uploads/2021/01/Chicken-Leg-Boneless-1.jpg",0],
  ["Drumstick With Skin",310,"https://admin.freshtodaybd.com/storage/products/64f31e90c6cf0.jpeg",0],
  ["Broiler Without Skin",350,"https://chopndrop.pk/cdn/shop/files/ChatGPTImageJul13_2026_01_56_21PM.png?v=1783937117",0],
+ ["Breast Boneless",430,"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMrW4Lx-AdcpRJwufdu2MCJ_xVsUfP8UAboyOtjobYdkTxT-_wXtn-6h8&s=10",0],
+["Drumstick Without Skin",320,"https://spicevillagehalalmeat.co.uk/cdn/shop/files/chicken-drumsticks-skinless-7405455.jpg?v=1792262522",0],
  ["Broiler Skin",150,"https://136390191.cdn6.editmysite.com/uploads/1/3/6/3/136390191/AYTIID55SGRXSABTW65SP2K5.jpeg",0],
+ ["Chicken Wings Premium",240,"https://onestophalal.com/cdn/shop/articles/raw_chicken_wings_1200x.jpg?v=1710053212",0]
  ["Gila Koliza Clean",260,"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdtUEdNMwxr7Rry_kzqX9gylt1IRHKC3K7pCuVuPDlaXHzG2Ct4aE5Ii4&s=10",0],
  ["Chicken Keema",480,"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNy2nk0SLBTCExza21Qti1cQjbvb59d-m0VDHcWEWiYrv-F1OhQppouCst&s=10",0],
- ["Drumstick Without Skin",320,"https://spicevillagehalalmeat.co.uk/cdn/shop/files/chicken-drumsticks-skinless-7405455.jpg?v=1792262522",0],
+ 
  ["Curry Cut",320,"https://cdn.uengage.io/uploads/65142/image-3483-1775039129.jpg",0],
  ["Full Leg With Skin",310,"https://gridironmeat.co.uk/wp-content/uploads/2016/09/Free-Range-Chicken-Legs-e1769334691125.jpg",0],
  ["Only Leg Clean",180,"https://timmyspetshop.ie/cdn/shop/files/bb-chicken-feet.jpg?v=1786540616&width=1440",0],
  ["Chicken Head",150,"https://rawpetco.com.au/cdn/shop/files/ChickenHead-RawPetCo0979.jpg?v=1736231131",0],
- ["Breast Boneless",430,"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMrW4Lx-AdcpRJwufdu2MCJ_xVsUfP8UAboyOtjobYdkTxT-_wXtn-6h8&s=10",0],
  ["Chicken Bones",130,"https://cdn.qvm.com.au/wp-content/uploads/2022/05/Chicken-Bones-5-Pieces-Per-Bag-3.00.png",0],
  // ["Shonali Chicken",350,"https://cdn.paragonfood.com.bd/images/thumbs/0000118_sonali-chicken-with-neck-800gm.webp",0],
  ["Whole Chicken With Skin",320,"https://bruchsbutchery.co.za/wp-content/uploads/2021/06/chicken-whole.jpeg",0],
- ["Chicken Wings Premium",240,"https://onestophalal.com/cdn/shop/articles/raw_chicken_wings_1200x.jpg?v=1710053212",0]];
+ ];
 const $=id=>document.getElementById(id),cart={},form=$("order");let term="",cur=0;
 offers.innerHTML=OFFERS.map(o=>`<div class="slide"><img src="${o[1]}" alt="" onerror="this.remove()"><div class="glass">${o[0]}</div></div>`).join("");
 let at=0;function slide(n){at=(at+n+OFFERS.length)%OFFERS.length;offers.scrollTo({left:offers.children[at].offsetLeft-offers.children[0].offsetLeft,behavior:"smooth"})}
